@@ -138,34 +138,6 @@ export default function Hero() {
               </motion.div>
             </div>
           </motion.div>
-
-          <motion.div
-            variants={floatingVariants}
-            animate="animate"
-            transition={{ delay: 0.5 }}
-            className="absolute -top-4 -right-2 hidden w-36 overflow-hidden rounded-2xl border border-white/20 shadow-xl sm:block lg:-right-8"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1563453392219-159e455b45f9?w=300&q=80&auto=format&fit=crop"
-              alt="Lemon floor cleaner"
-              className="aspect-square object-cover"
-              loading="lazy"
-            />
-          </motion.div>
-
-          <motion.div
-            variants={floatingVariants}
-            animate="animate"
-            transition={{ delay: 1 }}
-            className="absolute -bottom-4 -left-2 hidden w-32 overflow-hidden rounded-2xl border border-white/20 shadow-xl sm:block lg:-left-8"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1610557892470-55d9d77791ee?w=300&q=80&auto=format&fit=crop"
-              alt="Dishwasher liquid"
-              className="aspect-square object-cover"
-              loading="lazy"
-            />
-          </motion.div>
         </motion.div>
       </div>
     </section>

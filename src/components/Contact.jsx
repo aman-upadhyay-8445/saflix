@@ -20,9 +20,9 @@ export default function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const text = encodeURIComponent(
-      `Hi SAFLIX,\n\nName: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\n\nMessage: ${form.message}`,
+      `Hi SAFLIX,\n\nName: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\n\nMy question:\n${form.message}`,
     );
-    window.open(`${BRAND.whatsappUrl}?text=${text}`, '_blank');
+    window.open(`https://wa.me/${BRAND.phoneRaw}?text=${text}`, '_blank');
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 3000);
   };
@@ -163,7 +163,7 @@ export default function Contact() {
                   value={form.message}
                   onChange={handleChange}
                   className="w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder-slate-500 outline-none transition-colors focus:border-cyan-400/50 focus:ring-2 focus:ring-cyan-400/20"
-                  placeholder="Tell us about your order or inquiry..."
+                  placeholder="Type your question here — products, pricing, bulk orders, delivery..."
                 />
               </div>
             </motion.div>

@@ -6,7 +6,11 @@ export const BRAND = {
   phoneRaw: '919718916385',
   email: 'Supportsaflix@gmail.com',
   location: 'Delhi, India',
-  whatsappUrl: 'https://wa.me/919718916385',
+  whatsappPrefillMessage:
+    'Hi SAFLIX!\n\nI visited your website and have a question:\n\n',
+  get whatsappUrl() {
+    return `https://wa.me/${this.phoneRaw}?text=${encodeURIComponent(this.whatsappPrefillMessage)}`;
+  },
 };
 
 export const NAV_LINKS = [
